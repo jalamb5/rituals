@@ -1,5 +1,5 @@
 /* Rituals service worker — offline shell so a ritual never dies with connectivity. */
-const CACHE = "rituals-v17";
+const CACHE = "rituals-v18";
 const ASSETS = ["./", "./index.html", "./manifest.webmanifest", "./icon.svg",
                 "./audio/rise.wav", "./audio/shutdown.wav", "./audio/cats.wav"];
 
